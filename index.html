@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone-screen">
+    <div>
+      <h1>Welcome</h1>
+      <p class="subtitle">Log in to continue managing your workspace.</p>
+    </div>
+
+    <form id="login-form" class="stack">
+      <label>
+        Email Address
+        <input type="email" id="login-email" placeholder="design@framium.com" required />
+      </label>
+
+      <label>
+        Password
+        <input type="password" id="login-password" placeholder="••••••••" required />
+      </label>
+
+      <div class="right-link">
+        <a class="inline-link" href="forgot-password.html">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="btn-primary">Log in</button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <button type="button" class="btn-secondary" onclick="alert('Apple sign-in demo')">Continue with Apple</button>
+    <button type="button" class="btn-secondary" onclick="alert('Google sign-in demo')">Continue with Google</button>
+
+    <p class="subtitle center bottom-note">
+      Don't have an account? <a class="inline-link" href="forgot-password.html">Sign Up</a>
+    </p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
