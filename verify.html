@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verification</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone-screen">
+    <a class="back-btn" href="forgot-password.html" aria-label="Go back">←</a>
+
+    <div>
+      <h1>Verification</h1>
+      <p class="subtitle">Enter the code to continue</p>
+    </div>
+
+    <p class="subtitle center" style="margin-top: 24px;">
+      We sent a code to<br />
+      <strong id="target-destination" style="color:#111827;">happy@outlook.com</strong>
+    </p>
+
+    <form id="verify-form" class="stack">
+      <div class="code-inputs">
+        <input type="text" inputmode="numeric" maxlength="1" class="otp-box" required />
+        <input type="text" inputmode="numeric" maxlength="1" class="otp-box" required />
+        <input type="text" inputmode="numeric" maxlength="1" class="otp-box" required />
+        <input type="text" inputmode="numeric" maxlength="1" class="otp-box" required />
+      </div>
+
+      <button type="submit" class="btn-primary">Continue</button>
+
+      <p class="subtitle center">
+        Didn't receive the code?
+        <button type="button" class="inline-link" id="resend-btn">Send Again</button>
+      </p>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
